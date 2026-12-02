@@ -1,0 +1,1440 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#172d25">
+
+<title>Kayla Jelita — Personal Portfolio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --green: #172d25;
+    --green-light: #294b3b;
+    --green-soft: #dce6dc;
+    --cream: #f6f3e9;
+    --cream-dark: #e9e4d5;
+    --gold: #b99a5c;
+    --gold-light: #d9c394;
+    --text: #24352b;
+    --muted: #777c70;
+    --white: #fffefa;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--cream);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    overflow-x: hidden;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    display: block;
+    width: 100%;
+}
+
+::selection {
+    background: var(--gold-light);
+    color: var(--green);
+}
+
+.container {
+    width: 88%;
+    max-width: 1250px;
+    margin: auto;
+}
+
+.eyebrow {
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--gold);
+}
+
+.serif {
+    font-family: 'Cormorant Garamond', serif;
+}
+
+/* NAVIGATION */
+
+nav {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    z-index: 20;
+    padding: 27px 0;
+    color: var(--cream);
+}
+
+.nav-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 27px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.brand span {
+    color: var(--gold-light);
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.nav-links a {
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: #e4e7dd;
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: var(--gold-light);
+}
+
+.menu-button {
+    display: none;
+    background: none;
+    border: 0;
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 790px;
+    background: var(--green);
+    color: var(--cream);
+    position: relative;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    padding: 130px 0 80px;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    border: 1px solid rgba(217,195,148,.18);
+    border-radius: 50%;
+    right: -180px;
+    top: -180px;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    width: 450px;
+    height: 450px;
+    border: 1px solid rgba(217,195,148,.15);
+    border-radius: 50%;
+    right: -100px;
+    top: -100px;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    align-items: center;
+    gap: 70px;
+    position: relative;
+    z-index: 2;
+}
+
+.hero-text .eyebrow {
+    margin-bottom: 28px;
+}
+
+.hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(75px, 10vw, 140px);
+    line-height: .77;
+    font-weight: 500;
+    letter-spacing: -5px;
+}
+
+.hero h1 span {
+    display: block;
+    color: var(--gold-light);
+    font-style: italic;
+    margin-left: 35px;
+}
+
+.hero-line {
+    width: 75px;
+    height: 1px;
+    background: var(--gold);
+    margin: 38px 0 25px;
+}
+
+.hero-description {
+    max-width: 400px;
+    font-size: 12px;
+    line-height: 2;
+    color: #cbd5c9;
+}
+
+.hero-link {
+    display: inline-block;
+    margin-top: 32px;
+    padding: 14px 25px;
+    border: 1px solid var(--gold);
+    color: var(--gold-light);
+    font-size: 9px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.hero-link:hover {
+    background: var(--gold);
+    color: var(--green);
+}
+
+.hero-image-wrap {
+    position: relative;
+    max-width: 390px;
+    margin: auto;
+}
+
+.hero-image-border {
+    position: absolute;
+    inset: -17px 17px 17px -17px;
+    border: 1px solid var(--gold);
+}
+
+.hero-image {
+    height: 490px;
+    position: relative;
+    z-index: 1;
+    object-fit: cover;
+    background: var(--green-light);
+}
+
+.hero-image-caption {
+    position: absolute;
+    bottom: -24px;
+    right: -15px;
+    z-index: 2;
+    background: var(--gold);
+    color: var(--green);
+    padding: 13px 20px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 21px;
+    font-style: italic;
+}
+
+/* INTRO STRIP */
+
+.intro-strip {
+    background: var(--gold);
+    color: var(--green);
+    padding: 20px 0;
+    text-align: center;
+}
+
+.intro-strip p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 23px;
+    font-style: italic;
+}
+
+/* SECTION DEFAULT */
+
+section {
+    padding: 115px 0;
+}
+
+.section-heading {
+    margin-bottom: 55px;
+}
+
+.section-heading h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(48px, 7vw, 82px);
+    line-height: .95;
+    font-weight: 500;
+    margin-top: 18px;
+}
+
+.section-heading h2 em {
+    color: var(--gold);
+    font-weight: 500;
+}
+
+.section-heading p {
+    max-width: 420px;
+    font-size: 12px;
+    color: var(--muted);
+    line-height: 2;
+    margin-top: 20px;
+}
+
+/* ABOUT */
+
+.about {
+    background: var(--cream);
+}
+
+.about-layout {
+    display: grid;
+    grid-template-columns: .85fr 1.15fr;
+    gap: 90px;
+    align-items: start;
+}
+
+.about-number {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 190px;
+    line-height: .8;
+    color: var(--green-soft);
+}
+
+.about-note {
+    margin-top: 30px;
+    padding-left: 20px;
+    border-left: 2px solid var(--gold);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 23px;
+    font-style: italic;
+    line-height: 1.4;
+}
+
+.about-copy h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 38px;
+    font-weight: 500;
+    margin-bottom: 25px;
+}
+
+.about-copy p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 2.2;
+    margin-bottom: 18px;
+}
+
+/* PROFILE */
+
+.profile {
+    background: var(--cream-dark);
+}
+
+.profile-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+}
+
+.profile-intro {
+    background: var(--green);
+    color: var(--cream);
+    padding: 45px;
+    min-height: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.profile-intro h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 53px;
+    line-height: .95;
+    font-weight: 500;
+}
+
+.profile-intro h3 em {
+    color: var(--gold-light);
+}
+
+.profile-intro p {
+    color: #cbd5c9;
+    font-size: 11px;
+    line-height: 1.9;
+    max-width: 300px;
+}
+
+.profile-details {
+    display: flex;
+    flex-direction: column;
+}
+
+.detail-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 19px 0;
+    border-bottom: 1px solid #d0c9b9;
+}
+
+.detail-row span:first-child {
+    color: var(--muted);
+    font-size: 10px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.detail-row span:last-child {
+    font-size: 12px;
+    font-weight: 700;
+    text-align: right;
+}
+
+/* HOBBIES */
+
+.hobbies {
+    background: var(--green);
+    color: var(--cream);
+}
+
+.hobbies .section-heading h2 {
+    color: var(--cream);
+}
+
+.hobbies .section-heading p {
+    color: #b9c6b8;
+}
+
+.hobbies-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+.hobby {
+    min-height: 330px;
+    border-top: 1px solid var(--gold);
+    padding: 25px 20px;
+    position: relative;
+    transition: .3s;
+}
+
+.hobby:hover {
+    background: rgba(255,255,255,.05);
+    transform: translateY(-5px);
+}
+
+.hobby .number {
+    color: var(--gold-light);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 25px;
+}
+
+.hobby .symbol {
+    font-size: 48px;
+    margin: 45px 0 25px;
+}
+
+.hobby h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 35px;
+    font-weight: 500;
+}
+
+.hobby p {
+    color: #b9c6b8;
+    font-size: 11px;
+    line-height: 1.9;
+    margin-top: 12px;
+}
+
+/* MORE INTERESTS */
+
+.interests {
+    background: var(--green-soft);
+    padding: 65px 0;
+}
+
+.interests-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.interests h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 35px;
+    font-weight: 500;
+}
+
+.interest-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.interest-tags span {
+    border: 1px solid #aab9a9;
+    padding: 12px 18px;
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: var(--green);
+}
+
+/* FAITH AND PURPOSE */
+
+.faith {
+    background: var(--cream);
+}
+
+.faith-layout {
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+    gap: 75px;
+    align-items: center;
+}
+
+.faith-visual {
+    min-height: 440px;
+    background: var(--green);
+    color: var(--cream);
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.faith-visual::before,
+.faith-visual::after {
+    content: "";
+    position: absolute;
+    border: 1px solid rgba(217,195,148,.3);
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+}
+
+.faith-visual::after {
+    width: 320px;
+    height: 320px;
+}
+
+.cross {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 115px;
+    color: var(--gold-light);
+    position: relative;
+    z-index: 1;
+}
+
+.faith-visual h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 35px;
+    font-style: italic;
+    font-weight: 500;
+    position: relative;
+    z-index: 1;
+}
+
+.faith-copy h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 48px;
+    line-height: 1;
+    font-weight: 500;
+    margin-bottom: 25px;
+}
+
+.faith-copy h3 em {
+    color: var(--gold);
+}
+
+.faith-copy p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 2.2;
+    margin-bottom: 18px;
+}
+
+/* DREAMS */
+
+.dreams {
+    background: var(--gold-light);
+}
+
+.dreams-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.dreams-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(55px, 8vw, 95px);
+    line-height: .86;
+    font-weight: 500;
+    color: var(--green);
+}
+
+.dreams-title em {
+    display: block;
+    color: var(--white);
+}
+
+.dreams-copy {
+    border-left: 1px solid var(--green);
+    padding-left: 30px;
+}
+
+.dreams-copy p {
+    color: #4e5a4b;
+    font-size: 12px;
+    line-height: 2.2;
+    margin-bottom: 18px;
+}
+
+/* AWARDS */
+
+.awards {
+    background: var(--cream);
+}
+
+.awards-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 25px;
+    margin-bottom: 55px;
+}
+
+.awards-heading h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(50px, 7vw, 80px);
+    font-weight: 500;
+    line-height: .9;
+}
+
+.awards-heading h2 em {
+    color: var(--gold);
+}
+
+.awards-heading p {
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.9;
+    max-width: 260px;
+}
+
+.awards-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+}
+
+.award-card {
+    position: relative;
+}
+
+.award-card:nth-child(2) {
+    margin-top: 75px;
+}
+
+.award-image-wrap {
+    background: var(--cream-dark);
+    padding: 13px;
+}
+
+.award-card img {
+    height: 390px;
+    object-fit: cover;
+}
+
+.award-caption {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    border-bottom: 1px solid var(--gold);
+}
+
+.award-caption h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 26px;
+    font-weight: 600;
+}
+
+.award-caption span {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--gold);
+}
+
+/* FINAL MESSAGE */
+
+.closing {
+    background: var(--green);
+    color: var(--cream);
+    text-align: center;
+    padding: 130px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.closing .eyebrow {
+    margin-bottom: 30px;
+}
+
+.closing h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(55px, 10vw, 120px);
+    font-weight: 500;
+    line-height: .9;
+}
+
+.closing h2 em {
+    color: var(--gold-light);
+}
+
+.closing p {
+    max-width: 570px;
+    margin: 35px auto 0;
+    color: #cbd5c9;
+    font-size: 12px;
+    line-height: 2.1;
+}
+
+.closing-signature {
+    margin-top: 45px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 25px;
+    font-style: italic;
+    color: var(--gold-light);
+}
+
+/* FOOTER */
+
+footer {
+    background: #102019;
+    color: #d1d8cd;
+    padding: 28px 0;
+}
+
+.footer-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.footer-inner p,
+.footer-inner a {
+    font-size: 9px;
+    letter-spacing: 1.5px;
+}
+
+/* ANIMATION */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: opacity .8s ease, transform .8s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 850px) {
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background: var(--green-light);
+        padding: 25px 7%;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .menu-button {
+        display: block;
+    }
+
+    .hero-grid,
+    .about-layout,
+    .profile-layout,
+    .faith-layout,
+    .dreams-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-grid {
+        gap: 65px;
+    }
+
+    .hero-image-wrap {
+        width: 75%;
+    }
+
+    .about-layout {
+        gap: 35px;
+    }
+
+    .about-number {
+        font-size: 130px;
+    }
+
+    .profile-layout,
+    .faith-layout,
+    .dreams-layout {
+        gap: 40px;
+    }
+
+    .hobbies-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .hobby:last-child {
+        grid-column: span 2;
+    }
+}
+
+@media(max-width: 560px) {
+    .container {
+        width: 89%;
+    }
+
+    section {
+        padding: 80px 0;
+    }
+
+    .hero {
+        min-height: auto;
+        padding-top: 140px;
+    }
+
+    .hero h1 {
+        font-size: 85px;
+        letter-spacing: -3px;
+    }
+
+    .hero h1 span {
+        margin-left: 15px;
+    }
+
+    .hero-image-wrap {
+        width: 85%;
+    }
+
+    .hero-image {
+        height: 380px;
+    }
+
+    .intro-strip p {
+        font-size: 18px;
+    }
+
+    .profile-intro {
+        padding: 30px;
+        min-height: 300px;
+    }
+
+    .profile-intro h3 {
+        font-size: 45px;
+    }
+
+    .hobbies-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hobby:last-child {
+        grid-column: auto;
+    }
+
+    .hobby {
+        min-height: 270px;
+    }
+
+    .faith-visual {
+        min-height: 350px;
+    }
+
+    .awards-heading {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .awards-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .award-card:nth-child(2) {
+        margin-top: 0;
+    }
+
+    .award-card img {
+        height: 320px;
+    }
+
+    .closing {
+        padding: 100px 0;
+    }
+
+    .footer-inner {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<nav>
+    <div class="container nav-inner">
+
+        <a href="#home" class="brand">KAYLA<span>.</span></a>
+
+        <div class="nav-links" id="navLinks">
+            <a href="#about">About</a>
+            <a href="#profile">Profile</a>
+            <a href="#hobbies">Hobbies</a>
+            <a href="#faith">Faith</a>
+            <a href="#dreams">Dreams</a>
+            <a href="#awards">Awards</a>
+        </div>
+
+        <button class="menu-button" onclick="toggleMenu()" aria-label="Open menu">
+            ☰
+        </button>
+
+    </div>
+</nav>
+
+<!-- HERO -->
+
+<header class="hero" id="home">
+
+    <div class="container hero-grid">
+
+        <div class="hero-text">
+
+            <div class="eyebrow">
+                A PERSONAL JOURNEY · 2026
+            </div>
+
+            <h1>
+                Kayla
+                <span>Jelita.</span>
+            </h1>
+
+            <div class="hero-line"></div>
+
+            <p class="hero-description">
+                A curious heart, a growing mind, and dreams
+                guided by faith. This is a little glimpse
+                into my life, my passions, and the person
+                I hope to become.
+            </p>
+
+            <a href="#about" class="hero-link">
+                DISCOVER MY STORY ↓
+            </a>
+
+        </div>
+
+        <div class="hero-image-wrap">
+
+            <div class="hero-image-border"></div>
+
+            <img
+                src="profile.jpg"
+                alt="Kayla Jelita Injilya Ratulangi"
+                class="hero-image"
+            >
+
+            <div class="hero-image-caption">
+                A little about me.
+            </div>
+
+        </div>
+
+    </div>
+
+</header>
+
+<!-- INTRO STRIP -->
+
+<div class="intro-strip">
+    <p>“Growing with grace, living with purpose.”</p>
+</div>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <div class="eyebrow">01 — MY INTRODUCTION</div>
+            <h2>A STORY OF <em>ME.</em></h2>
+        </div>
+
+        <div class="about-layout">
+
+            <div>
+                <div class="about-number">01</div>
+
+                <div class="about-note">
+                    “Every new experience is a chance
+                    to discover something wonderful.”
+                </div>
+            </div>
+
+            <div class="about-copy">
+
+                <h3>Hello, I'm Kayla.</h3>
+
+                <p>
+                    Hi! My name is Kayla Jelita Injilya Ratulangi,
+                    but you can just call me Kayla. I was born on
+                    March 5, 2011, and I live in Manado.
+                </p>
+
+                <p>
+                    I really love trying new things, and I'm
+                    always so happy to have wonderful friends
+                    around me. I enjoy meeting people, making
+                    memories, and discovering new experiences.
+                </p>
+
+                <p>
+                    I believe that life is full of opportunities
+                    to learn, grow, and become a better person.
+                    Every day gives me another reason to keep
+                    moving forward.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PROFILE -->
+
+<section class="profile" id="profile">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <div class="eyebrow">02 — THE DETAILS</div>
+            <h2>GET TO <em>KNOW ME.</em></h2>
+        </div>
+
+        <div class="profile-layout">
+
+            <div class="profile-intro">
+
+                <div class="eyebrow">A FEW THINGS ABOUT ME</div>
+
+                <h3>
+                    Simply<br>
+                    <em>Kayla.</em>
+                </h3>
+
+                <p>
+                    A girl who loves new experiences,
+                    meaningful friendships, and dreams
+                    that make life exciting.
+                </p>
+
+            </div>
+
+            <div class="profile-details">
+
+                <div class="detail-row">
+                    <span>Full Name</span>
+                    <span>Kayla Jelita Injilya Ratulangi</span>
+                </div>
+
+                <div class="detail-row">
+                    <span>Nickname</span>
+                    <span>Kayla</span>
+                </div>
+
+                <div class="detail-row">
+                    <span>Birthday</span>
+                    <span>March 5, 2011</span>
+                </div>
+
+                <div class="detail-row">
+                    <span>Hometown</span>
+                    <span>Manado, Indonesia</span>
+                </div>
+
+                <div class="detail-row">
+                    <span>Favorite Activities</span>
+                    <span>Sports & Reading</span>
+                </div>
+
+                <div class="detail-row">
+                    <span>Biggest Wish</span>
+                    <span>Make My Parents Proud</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- HOBBIES -->
+
+<section class="hobbies" id="hobbies">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <div class="eyebrow">03 — WHAT I LOVE</div>
+            <h2>MY LITTLE <em>WORLD.</em></h2>
+            <p>
+                The activities that make my free time
+                more exciting and meaningful.
+            </p>
+        </div>
+
+        <div class="hobbies-grid">
+
+            <div class="hobby">
+                <div class="number">01</div>
+                <div class="symbol">🏀</div>
+                <h3>Basketball</h3>
+                <p>
+                    I enjoy playing basketball and
+                    spending time doing something active.
+                </p>
+            </div>
+
+            <div class="hobby">
+                <div class="number">02</div>
+                <div class="symbol">🏸</div>
+                <h3>Badminton</h3>
+                <p>
+                    Another sport I love because
+                    it makes my free time enjoyable.
+                </p>
+            </div>
+
+            <div class="hobby">
+                <div class="number">03</div>
+                <div class="symbol">🏃‍♀️</div>
+                <h3>Running</h3>
+                <p>
+                    I like running as a fun way
+                    to stay active and enjoy movement.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- MORE INTERESTS -->
+
+<section class="interests">
+
+    <div class="container interests-inner">
+
+        <h3>And sometimes...</h3>
+
+        <div class="interest-tags">
+            <span>BOOKS & READING</span>
+            <span>PLAYING GAMES</span>
+            <span>NEW EXPERIENCES</span>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FAITH -->
+
+<section class="faith" id="faith">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <div class="eyebrow">04 — WHAT GUIDES ME</div>
+            <h2>FAITH & <em>PURPOSE.</em></h2>
+        </div>
+
+        <div class="faith-layout">
+
+            <div class="faith-visual">
+
+                <div class="cross">✝</div>
+
+                <h3>Faith is part of my journey.</h3>
+
+            </div>
+
+            <div class="faith-copy">
+
+                <h3>
+                    A HEART TO<br>
+                    <em>SERVE OTHERS.</em>
+                </h3>
+
+                <p>
+                    One of my greatest hopes is to become
+                    a pastor one day. I want to follow
+                    the teachings of Christ and share
+                    God's truth with others.
+                </p>
+
+                <p>
+                    I hope to grow in faith, learn more
+                    every day, and become someone who
+                    can bring encouragement and kindness
+                    to the people around me.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- DREAMS -->
+
+<section class="dreams" id="dreams">
+
+    <div class="container dreams-layout">
+
+        <div class="dreams-title">
+            DREAMS<br>
+            WITH
+            <em>PURPOSE.</em>
+        </div>
+
+        <div class="dreams-copy">
+
+            <div class="eyebrow">05 — MY FUTURE</div>
+
+            <p>
+                Looking ahead, my greatest wish is to make
+                my parents proud. I hope to become successful
+                so I can help people who are in need.
+            </p>
+
+            <p>
+                I know there is still so much to learn,
+                but I will keep growing and doing my best
+                every day.
+            </p>
+
+            <p>
+                For me, success is not only about achieving
+                my own dreams. It is also about being able
+                to make a positive difference in other
+                people's lives.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- AWARDS -->
+
+<section class="awards" id="awards">
+
+    <div class="container">
+
+        <div class="awards-heading">
+
+            <div>
+                <div class="eyebrow">06 — SPECIAL MOMENTS</div>
+                <h2>Moments of <em>Achievement.</em></h2>
+            </div>
+
+            <p>
+                Every achievement is a reminder
+                to keep learning, growing, and
+                appreciating every opportunity.
+            </p>
+
+        </div>
+
+        <div class="awards-grid">
+
+            <div class="award-card">
+
+                <div class="award-image-wrap">
+                    <img
+                        src="award1.jpg"
+                        alt="Kayla's first award"
+                        loading="lazy"
+                    >
+                </div>
+
+                <div class="award-caption">
+                    <h3>First Achievement</h3>
+                    <span>01 / AWARD</span>
+                </div>
+
+            </div>
+
+            <div class="award-card">
+
+                <div class="award-image-wrap">
+                    <img
+                        src="award2.jpg"
+                        alt="Kayla's second award"
+                        loading="lazy"
+                    >
+                </div>
+
+                <div class="award-caption">
+                    <h3>Another Milestone</h3>
+                    <span>02 / AWARD</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CLOSING -->
+
+<section class="closing">
+
+    <div class="container">
+
+        <div class="eyebrow">A NOTE TO MY FUTURE SELF</div>
+
+        <h2>
+            Keep growing.<br>
+            Keep <em>believing.</em>
+        </h2>
+
+        <p>
+            I may not know exactly what the future holds,
+            but I know I want to keep learning, follow
+            my purpose, make my parents proud, and use
+            my life to help others. This is only the
+            beginning of my journey.
+        </p>
+
+        <div class="closing-signature">
+            With love, Kayla.
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="container footer-inner">
+
+        <p>© 2026 KAYLA JELITA INJILYA RATULANGI</p>
+
+        <p>MADE WITH PURPOSE & GRACE</p>
+
+        <a href="#home">BACK TO TOP ↑</a>
+
+    </div>
+
+</footer>
+
+<script>
+function toggleMenu() {
+    document.getElementById("navLinks").classList.toggle("open");
+}
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+    link.addEventListener("click", () => {
+        document.getElementById("navLinks").classList.remove("open");
+    });
+});
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            observer.unobserve(entry.target);
+        }
+    });
+}, {
+    threshold: 0.12
+});
+
+document.querySelectorAll(
+    ".section-heading, .about-layout, .profile-intro, .detail-row, .hobby, .faith-layout, .dreams-layout, .award-card"
+).forEach(element => {
+    element.classList.add("reveal");
+    observer.observe(element);
+});
+</script>
+
+</body>
+</html>
